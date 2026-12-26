@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  color-scheme: light;
+  --page: #f4f6f8;
+  --card: #ffffff;
+  --ink: #17202b;
+  --muted: #5b6775;
+  --line: #dfe4ea;
+  --hover: #eef2f6;
+  --primary: #17202b;
+  --primary-ink: #ffffff;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-none: #aab4c0;
+  --danger: #b42324;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #101214;
+  --card: #191919;
+  --ink: #efefef;
+  --muted: #a3a9b1;
+  --line: #303439;
+  --hover: #24272b;
+  --primary: #efefef;
+  --primary-ink: #17202b;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-none: #5d6670;
+  --danger: #ff8a8a;
+}
+
+@theme inline {
+  --font-sans: "IBM Plex Sans Thai", system-ui, sans-serif;
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-hover: var(--hover);
+  --color-primary: var(--primary);
+  --color-primary-ink: var(--primary-ink);
+  --color-series-1: var(--series-1);
+  --color-danger: var(--danger);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--page);
+    color: var(--ink);
+  }
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--series-1);
+    outline-offset: 2px;
+  }
+  .recharts-surface:focus,
+  .recharts-sector:focus {
+    outline: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -68,7 +68,7 @@ export function Dashboard({ initialJobs }: { initialJobs: Job[] }) {
       <main className="mx-auto grid w-full max-w-[1600px] min-w-0 flex-1 content-start gap-6 p-4 sm:p-6">
         <header className="flex flex-wrap items-center justify-between gap-4">
           <h1 className="min-w-0 text-2xl leading-snug font-semibold">
-            ตำแหน่งงานสหกิจศึกษา วิศวกรรมเคมีและเคมีเภสัช
+            ตำแหน่งงานสหกิจศึกษา วิศวกรรมศาสตร์
           </h1>
           <div className="flex flex-wrap gap-2">
             <Button aria-label="สลับธีมสว่าง/มืด" onClick={toggleTheme}>

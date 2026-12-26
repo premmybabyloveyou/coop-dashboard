@@ -5,7 +5,7 @@ import "@fontsource/ibm-plex-sans-thai/600.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ตำแหน่งงานสหกิจศึกษา วิศวกรรมเคมีและเคมีเภสัช",
+  title: "ตำแหน่งงานสหกิจศึกษา วิศวกรรมศาสตร์",
   description: "Dashboard ตำแหน่งงานสหกิจศึกษาจากไฟล์ Excel",
 };
 
